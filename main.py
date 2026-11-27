@@ -10,18 +10,37 @@ from model_pipeline import (
 
 
 def main():
-
     parser = argparse.ArgumentParser()
 
-    parser.add_argument("--prepare", action="store_true", help="Prepare the data")
+    parser.add_argument(
+        "--prepare",
+        action="store_true",
+        help="Prepare the data",
+    )
 
-    parser.add_argument("--train", action="store_true", help="Train the model")
+    parser.add_argument(
+        "--train",
+        action="store_true",
+        help="Train the model",
+    )
 
-    parser.add_argument("--evaluate", action="store_true", help="Evaluate the model")
+    parser.add_argument(
+        "--evaluate",
+        action="store_true",
+        help="Evaluate the model",
+    )
 
-    parser.add_argument("--save", action="store_true", help="Save the model")
+    parser.add_argument(
+        "--save",
+        action="store_true",
+        help="Save the model",
+    )
 
-    parser.add_argument("--load", action="store_true", help="Load the model")
+    parser.add_argument(
+        "--load",
+        action="store_true",
+        help="Load the model",
+    )
 
     args = parser.parse_args()
 
